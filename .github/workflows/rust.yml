@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Install tdb-dev
-        run: sudo apt install -y libtdb-dev
+        run: sudo apt-get update && sudo apt-get install -y libtdb-dev
         if: matrix.os == 'ubuntu-latest'
       - name: Install tdb
         run: brew install tdb
